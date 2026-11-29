@@ -1,0 +1,12 @@
+# Veri dosyası koddan indirilir; depoya eklenmez
+*.csv
+*.zip
+
+# Python / Jupyter geçici dosyaları
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
